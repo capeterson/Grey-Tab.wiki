@@ -1,1 +1,1 @@
-Welcome to the Grey-Tab wiki!
+If you're an ISV, see [[Security]], [[Support]], and [[ISVs]] before using this on customer organizations.
