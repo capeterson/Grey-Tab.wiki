@@ -1,0 +1,6 @@
+Grey Tab connects to salesforce by reading your existing session id from chrome's cookie cache, and then opening a connection to salesforce via the AJAX toolkit.
+
+What does that mean?
+It means that Grey Tab "piggybacks" on your existing session with salesforce, rather than creating it's own. This is in contrast to applications like data loader that need your username and password to generate their own session.
+
+By using your existing session id, Grey Tab never has access to your salesforce password. When you log out or your session expires due to inactivity Grey Tab's access to your org will expire as well. Unlike oAuth there is no lasting access token that you will need to revoke.
