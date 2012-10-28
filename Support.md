@@ -1,4 +1,4 @@
-Grey Tabs makes use of a number of APIs to salesforce that are not officially supported.  As such there it is possible that salesforce will make changes that break Grey Tab's functionality. 
+Grey Tab makes use of a number of APIs to salesforce that are not officially supported.  As such there it is possible that salesforce will make changes that break Grey Tab's functionality. 
 
 Based on this, you should never rely on Grey Tab for any critical functionality, and you should always have a plan for if and when this does happen.
 
