@@ -1,4 +1,4 @@
-Grey Tab connects to salesforce by reading your existing session id from chrome's cookie cache, and then opening a connection to salesforce via the AJAX toolkit.
+Grey Tab connects to salesforce by reading your existing session id from chrome's cookie cache, and then opening a connection to salesforce via the AJAX toolkit (a javascript-based implementation of the Partner SOAP API).
 
 What does that mean?
 It means that Grey Tab "piggybacks" on your existing session with salesforce, rather than creating it's own. This is in contrast to applications like data loader that need your username and password to generate their own session.
